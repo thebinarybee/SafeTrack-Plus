@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "773381379251",
+    "project_id": "serenicare-3d172",
+    "storage_bucket": "serenicare-3d172.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:773381379251:android:2d4e9019d331f87c860cc6",
+        "android_client_info": {
+          "package_name": "com.kabita.serenicare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDn_petXSOv_IqJ8-nPbmTfFwZ-EVhjGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
